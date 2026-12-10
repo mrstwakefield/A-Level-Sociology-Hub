@@ -1034,6 +1034,133 @@ mark{background:#FFE17A;color:#18203A;border-radius:3px;padding:0 1px}
 :root[data-skin="squeaks"]{--paper:#FF7EB6;--card:#FFF4B0;--ink:#2A1030;--muted:#6A1F4E;--line:#E0428C;--soft:#FFD93B;--good:#0E7A3E;--good-bg:#C9F7D6;--warn:#B0124F;--warn-bg:#FFD0E2;color-scheme:light}
 :root[data-skin="squeaks"] body{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22140%22%20height%3D%22140%22%20opacity%3D%22.5%22%3E%3Ctext%20x%3D%2210%22%20y%3D%2244%22%20font-size%3D%2230%22%3E%F0%9F%90%80%3C/text%3E%3Ctext%20x%3D%2270%22%20y%3D%22104%22%20font-size%3D%2230%22%3E%F0%9F%A7%80%3C/text%3E%3Ctext%20x%3D%2274%22%20y%3D%2240%22%20font-size%3D%2218%22%3E%F0%9F%8E%93%3C/text%3E%3Ctext%20x%3D%2216%22%20y%3D%22100%22%20font-size%3D%2218%22%3E%E2%9C%A8%3C/text%3E%3C/svg%3E");background-size:140px 140px}
 :root[data-skin="squeaks"] .xpbar i{background:repeating-linear-gradient(45deg,#FF2E88 0 12px,#FFD93B 12px 24px,#7CE0FF 24px 36px)}
+/* ===== theory themes: Marxism, functionalism, feminism, interactionism, postmodernism, New Right ===== */
+:root[data-skin="thmarx"]{--paper:#2A0707;--card:#3A0B0B;--ink:#FFF1D6;--muted:#E8B9A0;--line:#6E1A14;--soft:#4A1210;--good:#FFD23F;--good-bg:#4A3A08;--warn:#FF7A59;--warn-bg:#4A1A10;color-scheme:dark}
+:root[data-skin="thmarx"] body{background-image:repeating-linear-gradient(135deg,rgba(255,60,40,.07) 0 22px,transparent 22px 44px)}
+:root[data-skin="thmarx"] .top h1{color:#FFD23F}
+:root[data-skin="thmarx"] .top h1::before{content:"✊ "}
+:root[data-skin="thmarx"] .xpbar i{background:repeating-linear-gradient(90deg,#D7261E 0 16px,#FFD23F 16px 22px)}
+:root[data-skin="thmarx"] .btn{background:#D7261E;border-color:#D7261E;color:#FFF1D6}
+:root[data-skin="thmarx"] .btn.ghost{background:transparent;color:#FFD23F;border-color:#FFD23F}
+
+:root[data-skin="thfunc"]{--paper:#E3F4F1;--card:#FFFFFF;--ink:#0D3B36;--muted:#3F6F68;--line:#A9D6CE;--soft:#CDEBE5;--good:#0E8A6E;--good-bg:#D2F2E8;--warn:#C2410C;--warn-bg:#FDE4D6;color-scheme:light}
+:root[data-skin="thfunc"] body{background-image:radial-gradient(circle at 20px 20px,rgba(13,138,110,.12) 0 6px,transparent 7px);background-size:40px 40px}
+:root[data-skin="thfunc"] .top h1::before{content:"⚙️ "}
+:root[data-skin="thfunc"] .xpbar i{background:linear-gradient(90deg,#0E8A6E,#3CC9A5,#0E8A6E);background-size:200% 100%;animation:thSlide 3s linear infinite}
+
+:root[data-skin="thfem"]{--paper:#F4ECFA;--card:#FFFFFF;--ink:#2E1240;--muted:#6A4A80;--line:#D5BFE6;--soft:#E9DCF4;--good:#2E8B57;--good-bg:#DCF2E4;--warn:#B0124F;--warn-bg:#FBD9E6;color-scheme:light}
+:root[data-skin="thfem"] body{background-image:linear-gradient(180deg,rgba(107,45,140,.10) 0 33%,rgba(255,255,255,0) 33% 66%,rgba(46,139,87,.10) 66%);background-size:100% 120px}
+:root[data-skin="thfem"] .top h1{color:#6B2D8C}
+:root[data-skin="thfem"] .top h1::before{content:"♀ ";color:#2E8B57}
+:root[data-skin="thfem"] .xpbar i{background:linear-gradient(90deg,#6B2D8C 0 33%,#FFFFFF 33% 66%,#2E8B57 66%)}
+
+:root[data-skin="thint"]{--paper:#1A0D12;--card:#2A141B;--ink:#FFF3E3;--muted:#D9B8A6;--line:#5A2A35;--soft:#3A1C24;--good:#F2C14E;--good-bg:#43360F;--warn:#FF8A80;--warn-bg:#4A1A1E;color-scheme:dark}
+:root[data-skin="thint"] body{background-image:radial-gradient(ellipse at 50% -10%,rgba(255,220,150,.18),transparent 60%)}
+:root[data-skin="thint"] .top h1{color:#F2C14E}
+:root[data-skin="thint"] .top h1::before{content:"🎭 "}
+:root[data-skin="thint"] .xpbar i{background:linear-gradient(90deg,#8B1E2D,#C0392B,#F2C14E)}
+
+:root[data-skin="thpomo"]{--paper:#0B0420;--card:#170A33;--ink:#F4ECFF;--muted:#B9A6E6;--line:#3A2470;--soft:#24124A;--good:#39FF9E;--good-bg:#0E3A2A;--warn:#FF4FD8;--warn-bg:#3A0F36;color-scheme:dark}
+:root[data-skin="thpomo"] body{background:linear-gradient(120deg,#0B0420,#2A0B4A,#08263A,#0B0420);background-size:300% 300%;animation:thPomoBg 14s ease-in-out infinite}
+:root[data-skin="thpomo"] .top h1{background:linear-gradient(90deg,#FF4FD8,#39FF9E,#4FC3FF,#FFE14F,#FF4FD8);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:thSlide 6s linear infinite}
+:root[data-skin="thpomo"] .top h1 span{-webkit-text-fill-color:var(--muted)}
+:root[data-skin="thpomo"] .xpbar i{background:linear-gradient(90deg,#FF4FD8,#39FF9E,#4FC3FF,#FFE14F);background-size:200% 100%;animation:thSlide 2s linear infinite}
+
+:root[data-skin="thnr"]{--paper:#E8EEF9;--card:#FFFFFF;--ink:#0B2350;--muted:#45608F;--line:#BFCDE8;--soft:#D9E3F5;--good:#1C6FD6;--good-bg:#DCE9FB;--warn:#C2410C;--warn-bg:#FDE4D6;color-scheme:light}
+:root[data-skin="thnr"] body{background-image:linear-gradient(90deg,rgba(28,111,214,.07) 1px,transparent 1px),linear-gradient(rgba(28,111,214,.07) 1px,transparent 1px);background-size:28px 28px}
+:root[data-skin="thnr"] .top h1::before{content:"🥣 "}
+:root[data-skin="thnr"] .xpbar i{background:repeating-linear-gradient(90deg,#1C6FD6 0 14px,#F2C14E 14px 20px)}
+
+@keyframes thSlide{from{background-position:0 0}to{background-position:200% 0}}
+@keyframes thPomoBg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+/* scenes */
+:root[data-skin="thmarx"] #fx-thmarx,:root[data-skin="thfunc"] #fx-thfunc,:root[data-skin="thfem"] #fx-thfem,:root[data-skin="thint"] #fx-thint,:root[data-skin="thpomo"] #fx-thpomo,:root[data-skin="thnr"] #fx-thnr{display:block}
+.skinfx .bob{position:absolute;bottom:0;width:84px;height:118px}
+.skinfx .bob .bh{transform-origin:40px 86px;animation:thBobble 1.6s ease-in-out infinite}
+.skinfx .bob .sp{animation:thSpring 1.6s ease-in-out infinite;transform-origin:40px 100px}
+@keyframes thBobble{0%,100%{transform:rotate(-11deg) translateY(0)}25%{transform:rotate(0) translateY(-5px)}50%{transform:rotate(11deg) translateY(0)}75%{transform:rotate(0) translateY(-3px)}}
+@keyframes thSpring{0%,50%,100%{transform:scaleY(1)}25%,75%{transform:scaleY(1.25)}}
+
+#fx-thmarx{background:linear-gradient(180deg,#5A0F0C,#2A0707)}
+#fx-thmarx .bob{left:10px}
+#fx-thmarx .flag{right:96px;bottom:6px;width:4px;height:96px;background:#C9A24A;border-radius:2px}
+#fx-thmarx .flag i{position:absolute;left:4px;top:4px;width:62px;height:38px;background:#D7261E;transform-origin:0 50%;animation:thFlag 1.1s ease-in-out infinite alternate;border-radius:0 6px 6px 0;box-shadow:inset -10px 0 0 rgba(0,0,0,.15)}
+#fx-thmarx .flag b{position:absolute;left:24px;top:12px;color:#FFD23F;font-size:14px;animation:thFlag 1.1s ease-in-out infinite alternate}
+@keyframes thFlag{from{transform:skewY(-6deg) scaleX(.94)}to{transform:skewY(6deg) scaleX(1.04)}}
+#fx-thmarx .g1{right:14px;bottom:8px;width:52px;height:52px;animation:thSpin 6s linear infinite}
+#fx-thmarx .g2{right:56px;bottom:46px;width:34px;height:34px;animation:thSpin 4s linear infinite reverse}
+#fx-thmarx .st{color:#FFD23F;font-size:13px;animation:twinkle 1.6s ease-in-out infinite}
+#fx-thmarx .fl{color:#FFD23F}
+@keyframes thSpin{to{transform:rotate(360deg)}}
+
+#fx-thfunc .bob{left:8px}
+#fx-thfunc .cg{width:54px;height:54px}
+#fx-thfunc .c1{left:104px;bottom:30px;animation:thSpin 5s linear infinite}
+#fx-thfunc .c2{left:152px;bottom:52px;animation:thSpin 5s linear infinite reverse}
+#fx-thfunc .c3{left:200px;bottom:26px;animation:thSpin 5s linear infinite}
+#fx-thfunc .ce{width:54px;height:54px;line-height:54px;text-align:center;font-size:20px}
+#fx-thfunc .ecg{right:8px;top:24px;width:96px;height:30px}
+#fx-thfunc .ecg path{stroke-dasharray:140;stroke-dashoffset:140;animation:thEcg 2s linear infinite}
+@keyframes thEcg{to{stroke-dashoffset:-140}}
+
+#fx-thfem{background:linear-gradient(180deg,#F4ECFA,#E9DCF4)}
+#fx-thfem .bob{left:8px}
+#fx-thfem .pl{bottom:0;width:78px;height:96px;transform-origin:50% 100%}
+#fx-thfem .pl b{display:block;margin:0 auto;width:74px;padding:5px 2px;border-radius:4px;font:800 10px/1.15 var(--display);text-align:center;color:#fff;border:2px solid #fff;box-shadow:0 2px 4px rgba(0,0,0,.15)}
+#fx-thfem .pl i{display:block;margin:0 auto;width:4px;height:48px;background:#8B5A2B}
+#fx-thfem .p1{left:104px;animation:thMarch 1.2s ease-in-out infinite}
+#fx-thfem .p2{left:176px;animation:thMarch 1.2s ease-in-out .3s infinite}
+#fx-thfem .p3{left:248px;animation:thMarch 1.2s ease-in-out .6s infinite}
+#fx-thfem .p1 b{background:#6B2D8C}#fx-thfem .p2 b{background:#2E8B57}#fx-thfem .p3 b{background:#B0124F}
+@keyframes thMarch{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-8px) rotate(4deg)}}
+#fx-thfem .vs{color:#6B2D8C;font-size:16px;font-weight:800;opacity:0;animation:heartUp 3s ease-out infinite}
+
+#fx-thint{background:#12070B}
+#fx-thint .spot{left:50%;top:-20px;width:150px;height:150px;margin-left:-75px;background:radial-gradient(ellipse at 50% 30%,rgba(255,230,160,.45),transparent 65%)}
+#fx-thint .floor{left:0;right:0;bottom:0;height:16px;background:#5A3A1E}
+#fx-thint .mk{left:50%;bottom:20px;margin-left:-26px;width:52px;height:52px;font-size:44px;line-height:52px;text-align:center}
+#fx-thint .m1{animation:thFront 6s infinite}#fx-thint .m2{opacity:0;animation:thBack 6s infinite}
+#fx-thint .sg{left:50%;top:8px;margin-left:-60px;width:120px;text-align:center;font:800 11px/1 var(--display);letter-spacing:.08em;color:#F2C14E}
+#fx-thint .s1{animation:thFront 6s infinite}#fx-thint .s2{opacity:0;animation:thBack 6s infinite}
+#fx-thint .cu{top:0;bottom:16px;width:52%;background:repeating-linear-gradient(90deg,#8B1E2D 0 10px,#6E1622 10px 20px);z-index:4}
+#fx-thint .cl{left:0;transform-origin:0 0;animation:thCurL 6s ease-in-out infinite}
+#fx-thint .cr{right:0;transform-origin:100% 0;animation:thCurR 6s ease-in-out infinite}
+@keyframes thCurL{0%,8%,92%,100%{transform:translateX(0)}20%,80%{transform:translateX(-78%)}}
+@keyframes thCurR{0%,8%,92%,100%{transform:translateX(0)}20%,80%{transform:translateX(78%)}}
+@keyframes thFront{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+@keyframes thBack{0%,45%{opacity:0}50%,95%{opacity:1}100%{opacity:0}}
+
+#fx-thpomo{background:#0B0420}
+#fx-thpomo .tv{width:58px;height:44px;border:3px solid #FF4FD8;border-radius:8px;background:#170A33;font-size:22px;line-height:38px;text-align:center;box-shadow:0 0 12px rgba(255,79,216,.6)}
+#fx-thpomo .t1{left:14px;top:28px;animation:thFloat 3s ease-in-out infinite}
+#fx-thpomo .t2{left:92px;top:58px;border-color:#39FF9E;box-shadow:0 0 12px rgba(57,255,158,.6);animation:thFloat 3.4s ease-in-out .5s infinite}
+#fx-thpomo .tv span{display:inline-block;animation:thFlick 2.4s steps(1) infinite}
+#fx-thpomo .gl{right:12px;top:30px;font:900 22px/1 var(--display);color:#4FC3FF;text-shadow:2px 0 #FF4FD8,-2px 0 #39FF9E;animation:thGlitch 1.8s steps(1) infinite}
+#fx-thpomo .sw{top:-24px;font-size:18px;animation:thFall 3s linear infinite}
+@keyframes thFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+@keyframes thFlick{0%{opacity:1}48%{opacity:.3}50%{opacity:1}}
+@keyframes thGlitch{0%,100%{transform:none}10%{transform:translate(-3px,1px) skewX(-8deg)}12%{transform:translate(3px,-1px)}14%{transform:none}60%{transform:translate(2px,0) skewX(10deg)}62%{transform:none}}
+@keyframes thFall{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(160px) rotate(360deg);opacity:1}}
+
+#fx-thnr{background:linear-gradient(180deg,#FFF8E1,#E8EEF9)}
+#fx-thnr .bx{left:22px;bottom:4px;width:84px;height:108px;border-radius:6px;background:linear-gradient(160deg,#F2C14E,#E0922A);border:3px solid #0B2350;text-align:center;transform-origin:50% 100%;animation:thHop 1.4s ease-in-out infinite;overflow:hidden}
+#fx-thnr .bx b{display:block;margin-top:6px;font:900 11px/1.05 var(--display);color:#0B2350}
+#fx-thnr .bx span{display:block;font-size:30px;margin-top:6px}
+#fx-thnr .bx small{display:block;font:700 8px/1.1 var(--body);color:#0B2350;margin-top:4px}
+#fx-thnr .bw{left:150px;bottom:6px;font-size:40px}
+#fx-thnr .fk{left:166px;bottom:52px;font-size:14px;animation:thFlake 1.4s ease-out infinite}
+#fx-thnr .fk+.fk{left:180px;animation-delay:.45s}#fx-thnr .fk+.fk+.fk{left:158px;animation-delay:.9s}
+#fx-thnr .hs{right:16px;bottom:10px;font-size:34px;animation:thFloat 3s ease-in-out infinite}
+@keyframes thHop{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes thFlake{0%{transform:translate(-30px,-10px);opacity:0}30%{opacity:1}100%{transform:translate(0,30px);opacity:0}}
+
+@media (prefers-reduced-motion:reduce){
+  .skinfx .bob .bh,.skinfx .bob .sp,#fx-thmarx *,#fx-thfunc *,#fx-thfem *,#fx-thint *,#fx-thpomo *,#fx-thnr *{animation:none!important}
+  #fx-thint .cu{display:none}
+  :root[data-skin="thpomo"] body,:root[data-skin="thpomo"] .top h1,:root[data-skin="thpomo"] .xpbar i,:root[data-skin="thfunc"] .xpbar i{animation:none}
+}
+
 /* ---- little animated scenes for the pet themes (one per theme, under the title) ---- */
 .skinfx{display:none;position:relative;width:min(340px,100%);height:124px;margin:12px 0 0;pointer-events:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:color-mix(in srgb,var(--card) 88%,transparent)}
 :root[data-skin="petgoose"] #fx-petgoose,:root[data-skin="petdog"] #fx-petdog,:root[data-skin="petcat"] #fx-petcat,:root[data-skin="petpeacock"] #fx-petpeacock,:root[data-skin="pethans"] #fx-pethans,:root[data-skin="petbobo"] #fx-petbobo,:root[data-skin="squeaks"] #fx-squeaks{display:block}
@@ -1396,15 +1523,17 @@ const SKINS=[
   {id:"auto", name:"Auto", lvl:1, sw:["#EEF1F7","#121829"], desc:"Follows your device"},
   {id:"light", name:"Light", lvl:1, sw:["#EEF1F7","#FFFFFF"], desc:"Always light"},
   {id:"dark", name:"Dark", lvl:1, sw:["#121829","#1B233B"], desc:"Always dark"},
-  {id:"mint", name:"Social Mobility", lvl:4, sw:["#E6F5EF","#1C8A5E"], desc:"Fresh, green and upwardly mobile 🌱"},
+  {id:"thfunc", name:"Functionalism", lvl:4, sw:["#E3F4F1","#0E8A6E"], desc:"Theory theme: Durkheim bobbles while the cogs of society turn ⚙️"},
+  {id:"thmarx", name:"Marxism", lvl:8, sw:["#2A0707","#D7261E"], desc:"Theory theme: Marx bobbles, the red flag waves ✊"},
+  {id:"thfem", name:"Feminism", lvl:12, sw:["#F4ECFA","#6B2D8C"], desc:"Theory theme: suffragette purple, white and green ♀"},
+  {id:"thint", name:"Interactionism", lvl:20, sw:["#1A0D12","#8B1E2D"], desc:"Theory theme: front stage, back stage 🎭"},
+  {id:"thpomo", name:"Postmodernism", lvl:48, sw:["#0B0420","#FF4FD8"], desc:"Theory theme: neon, glitchy, pick 'n' mix 🍬"},
+  {id:"thnr", name:"New Right", lvl:56, sw:["#E8EEF9","#1C6FD6"], desc:"Theory theme: the cereal packet family 🥣"},
   {id:"dreams", name:"Warm Bath", lvl:6, sw:["#1A1640","#B9A7FF"], desc:"Parsons: the family soothes away the stress of the day 🛁"},
-  {id:"peach", name:"Primary Socialisation", lvl:8, sw:["#FFF1E8","#F08A5D"], desc:"Soft and warm, like early childhood in the family 🍑"},
   {id:"coffee", name:"Coffee House", lvl:10, sw:["#2A1A12","#D9A066"], desc:"Habermas: public debate began in the coffee houses ☕"},
-  {id:"sky", name:"Open Society", lvl:12, sw:["#EAF4FD","#3B8ED8"], desc:"Calm blue skies and open minds 💙"},
   {id:"volts", name:"Revolution", lvl:14, sw:["#111111","#FFD400"], desc:"Workers of the world, revise! ⚡"},
   {id:"gold", name:"Gold Standard", lvl:16, sw:["#FBF4E2","#C99A17"], desc:"Representative, reliable and valid ⭐"},
   {id:"slime", name:"Grassroots", lvl:18, sw:["#A2C13C","#1E2A08"], desc:"Social movements, from the ground up 🌱"},
-  {id:"lavender", name:"Value Consensus", lvl:20, sw:["#F3EEFC","#8B6BD9"], desc:"Calm and shared: everybody agrees 💜"},
   {id:"veggie", name:"Allotment", lvl:22, sw:["#EEF7E6","#4C9A2A"], desc:"Durkheim's organic analogy, taken literally 🥦"},
   {id:"ocean", name:"The Dark Figure", lvl:24, sw:["#0B1C2C","#3BA7D9"], desc:"Most crime lies below the surface 🧊"},
   {id:"pavlov", name:"School Bell", lvl:26, sw:["#F6E7D2","#A0602C"], desc:"The hidden curriculum: move when the bell rings 🔔"},
@@ -1418,9 +1547,7 @@ const SKINS=[
   {id:"inner", name:"Power Elite", lvl:42, sw:["#2A0F1E","#E8A87C"], desc:"A small inner circle at the very top 🌹"},
   {id:"pink", name:"Pink Collar", lvl:44, sw:["#FCEEF4","#D6478F"], desc:"For the gendered jobs sociologists write about 💗"},
   {id:"arcade8", name:"8-bit Arcade", lvl:46, sw:["#0B0B1E","#FF2E9A"], desc:"Postmodern nostalgia, pixel by pixel 🎮"},
-  {id:"grape", name:"Purple Prose", lvl:48, sw:["#1E1033","#B57BFF"], desc:"Deep purple for deep theory 🟣"},
   {id:"terminal", name:"Network Society", lvl:52, sw:["#050805","#39FF6A"], desc:"Castells: life organised through digital networks 💻"},
-  {id:"cocoa", name:"Hot Chocolate", lvl:56, sw:["#1F1612","#D9A066"], desc:"A cosy reward after revising 🍫"},
   {id:"chalk", name:"Chalkboard", lvl:60, sw:["#1F3B2D","#F1F5EE"], desc:"Green board, chalky text 🖍️"},
   {id:"ink", name:"Ink & Quill", lvl:64, sw:["#F7F4EC","#1D3C8F"], desc:"Fountain-pen blue for the Fount 🖋️"},
   {id:"library", name:"Library", lvl:68, sw:["#1E2B22","#E2C178"], desc:"Green leather and brass 📚"},
@@ -1501,9 +1628,25 @@ const SKIN_FX={
   scholar:()=>`<div class="fa wsc"><span class="wl" style="top:22px"></span><span class="wl" style="top:44px"></span><span class="wl" style="top:66px"></span></div><span class="fa tk tk1">✓</span><span class="fa tk tk2">✓</span><span class="fa tk tk3">✓</span><span class="fa pen">🖊️</span><div class="fa seal">A*</div><span class="fl">Top band ✦</span>`,
   squeaks:()=>`<div class="mz">${MAZE}<span class="ch">🌰</span><div class="rt">${petSVG(5,"happy",40)}</div></div><span class="fl">Professor Acorn runs the maze 🎓</span>`
 };
+/* bobblehead: a head on a spring above a little body. head = SVG inner for a 0 0 80 92 face area, coat = body colour */
+const bobble=(head,coat,label)=>`<div class="fa bob"><svg viewBox="0 0 80 118"><rect x="${label&&label.length>8?4:18}" y="100" width="${label&&label.length>8?72:44}" height="18" rx="8" fill="${coat}"/><rect x="30" y="112" width="20" height="6" rx="2" fill="rgba(0,0,0,.25)"/>${label?`<text x="40" y="113" text-anchor="middle" font-size="${label.length>8?6:7}" font-weight="800" fill="#fff" font-family="var(--display)">${label}</text>`:""}<g class="sp"><polyline points="40,86 34,90 46,93 34,96 46,99 40,102" fill="none" stroke="#9AA0AE" stroke-width="2.4" stroke-linejoin="round"/></g><g class="bh">${head}</g></svg></div>`;
+const HEAD_MARX=`<g fill="#F4F1EA" stroke="#C9C2B4" stroke-width="1.4"><circle cx="20" cy="28" r="15"/><circle cx="40" cy="18" r="17"/><circle cx="60" cy="28" r="15"/><circle cx="12" cy="46" r="12"/><circle cx="68" cy="46" r="12"/></g><ellipse cx="40" cy="44" rx="18" ry="19" fill="#F2C9A8"/><path d="M26 36 q6 -4 11 0 M43 36 q6 -4 11 0" stroke="#EDE8DD" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="33" cy="42" r="2.4" fill="#2A2230"/><circle cx="47" cy="42" r="2.4" fill="#2A2230"/><path d="M40 44 q-3 6 0 8" stroke="#C99A7A" stroke-width="1.6" fill="none"/><path d="M18 46 Q14 80 40 90 Q66 80 62 46 Q54 60 40 60 Q26 60 18 46Z" fill="#F4F1EA" stroke="#C9C2B4" stroke-width="1.4"/><path d="M29 55 Q40 49 51 55 Q40 59 29 55Z" fill="#E2DCCF"/><path d="M34 62 q6 4 12 0" stroke="#B8AFA0" stroke-width="1.6" fill="none"/>`;
+const HEAD_DURK=`<path d="M22 38 q-4 -8 2 -14" stroke="#4A3324" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M58 38 q4 -8 -2 -14" stroke="#4A3324" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="40" cy="38" rx="18" ry="22" fill="#F0C7A4"/><path d="M28 14 q12 -8 24 0" stroke="#E2B48E" stroke-width="2" fill="none"/><path d="M27 34 q5 -3 10 0 M43 34 q5 -3 10 0" stroke="#3A271B" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="33" cy="40" r="5.5" fill="none" stroke="#2A2230" stroke-width="1.6"/><circle cx="47" cy="40" r="5.5" fill="none" stroke="#2A2230" stroke-width="1.6"/><path d="M38.5 40 h3" stroke="#2A2230" stroke-width="1.6"/><circle cx="33" cy="40" r="2" fill="#2A2230"/><circle cx="47" cy="40" r="2" fill="#2A2230"/><path d="M24 48 Q24 72 40 92 Q56 72 56 48 Q49 58 40 58 Q31 58 24 48Z" fill="#3A271B"/><path d="M30 53 Q40 47 50 53 Q40 57 30 53Z" fill="#2A1B12"/>`;
+const HEAD_WOLL=`<g fill="#7A4A2A"><circle cx="22" cy="30" r="11"/><circle cx="58" cy="30" r="11"/><circle cx="18" cy="48" r="9"/><circle cx="62" cy="48" r="9"/><circle cx="40" cy="20" r="18"/></g><path d="M16 22 Q40 0 64 22 Q40 14 16 22Z" fill="#FFFFFF" stroke="#D5BFE6" stroke-width="1.4"/><ellipse cx="40" cy="44" rx="17" ry="20" fill="#F6D2B8"/><path d="M27 36 q5 -3 10 0 M43 36 q5 -3 10 0" stroke="#5A3420" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="33" cy="42" r="2.4" fill="#2A2230"/><circle cx="47" cy="42" r="2.4" fill="#2A2230"/><ellipse cx="29" cy="50" rx="3.4" ry="2" fill="#F2A08C" opacity=".8"/><ellipse cx="51" cy="50" rx="3.4" ry="2" fill="#F2A08C" opacity=".8"/><path d="M34 54 q6 5 12 0" stroke="#A23A4A" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M28 66 q12 8 24 0 l2 20 h-28z" fill="#FFFFFF" stroke="#D5BFE6" stroke-width="1.2"/>`;
+const GEAR=c=>`<svg viewBox="0 0 54 54"><g fill="${c}"><circle cx="27" cy="27" r="18"/>${[0,45,90,135,180,225,270,315].map(a=>`<rect x="23" y="1" width="8" height="10" rx="2" transform="rotate(${a} 27 27)"/>`).join("")}</g><circle cx="27" cy="27" r="7" fill="rgba(0,0,0,.25)"/></svg>`;
+Object.assign(SKIN_FX,{
+  thmarx:()=>`<span class="fl" style="left:auto;right:10px">Workers of the world, revise! ✊</span>${bobble(HEAD_MARX,"#D7261E","MARX")}<div class="fa flag"><i></i><b>★</b></div><div class="fa g1">${GEAR("#C9A24A")}</div><div class="fa g2">${GEAR("#8A6A2A")}</div><span class="fa st" style="right:150px;top:30px">★</span><span class="fa st" style="right:30px;top:24px;animation-delay:.8s">★</span><span class="fa st" style="right:120px;top:70px;animation-delay:.4s">★</span>`,
+  thfunc:()=>`<span class="fl" style="left:auto;right:10px;top:auto;bottom:8px">Everything has a function ⚙️</span>${bobble(HEAD_DURK,"#0E8A6E","DURKHEIM")}<div class="fa cg c1">${GEAR("#0E8A6E")}</div><div class="fa ce" style="left:104px;bottom:30px">👪</div><div class="fa cg c2">${GEAR("#3CC9A5")}</div><div class="fa ce" style="left:152px;bottom:52px">🏫</div><div class="fa cg c3">${GEAR("#0E8A6E")}</div><div class="fa ce" style="left:200px;bottom:26px">⛪</div><svg class="fa ecg" viewBox="0 0 96 30"><path d="M0 15 H30 L36 4 L42 26 L48 15 H96" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linejoin="round"/></svg>`,
+  thfem:()=>`<span class="fl" style="left:auto;right:10px">1792: A Vindication of the Rights of Woman</span>${bobble(HEAD_WOLL,"#6B2D8C","WOLLSTONECRAFT")}<div class="fa pl p1"><b>VOTES FOR WOMEN</b><i></i></div><div class="fa pl p2"><b>EQUAL PAY</b><i></i></div><div class="fa pl p3"><b>SMASH THE PATRIARCHY</b><i></i></div><span class="fa vs" style="left:150px;top:30px">♀</span><span class="fa vs" style="left:222px;top:24px;animation-delay:1s">♀</span><span class="fa vs" style="left:300px;top:34px;animation-delay:2s">♀</span>`,
+  thint:()=>`<div class="fa spot"></div><div class="fa floor"></div><span class="fa sg s1">FRONT STAGE</span><span class="fa sg s2">BACK STAGE</span><span class="fa mk m1">😁</span><span class="fa mk m2">😮‍💨</span><div class="fa cu cl"></div><div class="fa cu cr"></div><span class="fl" style="top:auto;bottom:22px;left:auto;right:10px;z-index:6;color:#F2C14E">Goffman's dramaturgy</span>`,
+  thpomo:()=>`<span class="fl" style="color:#39FF9E">Pick 'n' mix identity · hyperreality</span><div class="fa tv t1"><span>📺</span></div><div class="fa tv t2"><span>🤳</span></div><span class="fa gl">HYPERREAL</span>${["🍬","🍭","🍫","🍬","🍩","🍭"].map((s,i)=>`<span class="fa sw" style="left:${150+i*30}px;animation-delay:${(i*0.5).toFixed(1)}s">${s}</span>`).join("")}`,
+  thnr:()=>`<span class="fl" style="left:auto;right:10px">The cereal packet family</span><div class="fa bx"><b>FAMILY<br>FLAKES</b><span>👨‍👩‍👧‍👦</span><small>Traditional<br>values inside!</small></div><span class="fa bw">🥣</span><span class="fa fk">🌾</span><span class="fa fk">🌾</span><span class="fa fk">🌾</span><span class="fa hs">🏡</span>`
+});
+
 function skinFxMake(id){ const f=SKIN_FX[id]; if(!f || document.getElementById("fx-"+id)) return; const top=document.querySelector(".top"); if(!top) return;
   const d=document.createElement("div"); d.className="skinfx"; d.id="fx-"+id; d.setAttribute("aria-hidden","true"); d.innerHTML=f(); const h=top.querySelector("h1"); h?h.after(d):top.appendChild(d); }
 function applySkin(id){ setTimeout(()=>skinFxMake(id),0); if(id==="fount") setTimeout(fountStart,0); else fountStop(); if(id==="petpigeon") setTimeout(pongMake,0); if(id==="arcade8" && !document.getElementById("pixelCss")){ const l=document.createElement("link"); l.id="pixelCss"; l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"; document.head.appendChild(l); } const r=document.documentElement; r.removeAttribute("data-skin"); r.removeAttribute("data-theme"); if(id==="light"||id==="dark") r.setAttribute("data-theme",id); else if(id && id!=="auto") r.setAttribute("data-skin",id); }
+{ const TH_SWAP={mint:"thfunc",peach:"thmarx",sky:"thfem",lavender:"thint",grape:"thpomo",cocoa:"thnr"}; if(TH_SWAP[store.theme]){ store.theme=TH_SWAP[store.theme]; save(); } }
 applySkin(store.theme);
 
 /* ---------- boss battles ---------- */
