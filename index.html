@@ -1074,92 +1074,43 @@ mark{background:#FFE17A;color:#18203A;border-radius:3px;padding:0 1px}
 @keyframes thSlide{from{background-position:0 0}to{background-position:200% 0}}
 @keyframes thPomoBg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 
-/* scenes */
-:root[data-skin="thmarx"] #fx-thmarx,:root[data-skin="thfunc"] #fx-thfunc,:root[data-skin="thfem"] #fx-thfem,:root[data-skin="thint"] #fx-thint,:root[data-skin="thpomo"] #fx-thpomo,:root[data-skin="thnr"] #fx-thnr{display:block}
-.skinfx .bob{position:absolute;bottom:0;width:84px;height:118px}
-.skinfx .bob .bh{transform-origin:40px 86px;animation:thBobble 1.6s ease-in-out infinite}
-.skinfx .bob .sp{animation:thSpring 1.6s ease-in-out infinite;transform-origin:40px 100px}
-@keyframes thBobble{0%,100%{transform:rotate(-11deg) translateY(0)}25%{transform:rotate(0) translateY(-5px)}50%{transform:rotate(11deg) translateY(0)}75%{transform:rotate(0) translateY(-3px)}}
-@keyframes thSpring{0%,50%,100%{transform:scaleY(1)}25%,75%{transform:scaleY(1.25)}}
 
-#fx-thmarx{background:linear-gradient(180deg,#5A0F0C,#2A0707)}
-#fx-thmarx .bob{left:10px}
-#fx-thmarx .flag{right:96px;bottom:6px;width:4px;height:96px;background:#C9A24A;border-radius:2px}
-#fx-thmarx .flag i{position:absolute;left:4px;top:4px;width:62px;height:38px;background:#D7261E;transform-origin:0 50%;animation:thFlag 1.1s ease-in-out infinite alternate;border-radius:0 6px 6px 0;box-shadow:inset -10px 0 0 rgba(0,0,0,.15)}
-#fx-thmarx .flag b{position:absolute;left:24px;top:12px;color:#FFD23F;font-size:14px;animation:thFlag 1.1s ease-in-out infinite alternate}
-@keyframes thFlag{from{transform:skewY(-6deg) scaleX(.94)}to{transform:skewY(6deg) scaleX(1.04)}}
-#fx-thmarx .g1{right:14px;bottom:8px;width:52px;height:52px;animation:thSpin 6s linear infinite}
-#fx-thmarx .g2{right:56px;bottom:46px;width:34px;height:34px;animation:thSpin 4s linear infinite reverse}
-#fx-thmarx .st{color:#FFD23F;font-size:13px;animation:twinkle 1.6s ease-in-out infinite}
-#fx-thmarx .fl{color:#FFD23F}
-@keyframes thSpin{to{transform:rotate(360deg)}}
-
-#fx-thfunc .bob{left:8px}
-#fx-thfunc .cg{width:54px;height:54px}
-#fx-thfunc .c1{left:104px;bottom:30px;animation:thSpin 5s linear infinite}
-#fx-thfunc .c2{left:152px;bottom:52px;animation:thSpin 5s linear infinite reverse}
-#fx-thfunc .c3{left:200px;bottom:26px;animation:thSpin 5s linear infinite}
-#fx-thfunc .ce{width:54px;height:54px;line-height:54px;text-align:center;font-size:20px}
-#fx-thfunc .ecg{right:8px;top:24px;width:96px;height:30px}
-#fx-thfunc .ecg path{stroke-dasharray:140;stroke-dashoffset:140;animation:thEcg 2s linear infinite}
-@keyframes thEcg{to{stroke-dashoffset:-140}}
-
-#fx-thfem{background:linear-gradient(180deg,#F4ECFA,#E9DCF4)}
-#fx-thfem .bob{left:8px}
-#fx-thfem .pl{bottom:0;width:78px;height:96px;transform-origin:50% 100%}
-#fx-thfem .pl b{display:block;margin:0 auto;width:74px;padding:5px 2px;border-radius:4px;font:800 10px/1.15 var(--display);text-align:center;color:#fff;border:2px solid #fff;box-shadow:0 2px 4px rgba(0,0,0,.15)}
-#fx-thfem .pl i{display:block;margin:0 auto;width:4px;height:48px;background:#8B5A2B}
-#fx-thfem .p1{left:104px;animation:thMarch 1.2s ease-in-out infinite}
-#fx-thfem .p2{left:176px;animation:thMarch 1.2s ease-in-out .3s infinite}
-#fx-thfem .p3{left:248px;animation:thMarch 1.2s ease-in-out .6s infinite}
-#fx-thfem .p1 b{background:#6B2D8C}#fx-thfem .p2 b{background:#2E8B57}#fx-thfem .p3 b{background:#B0124F}
-@keyframes thMarch{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-8px) rotate(4deg)}}
-#fx-thfem .vs{color:#6B2D8C;font-size:16px;font-weight:800;opacity:0;animation:heartUp 3s ease-out infinite}
-
-#fx-thint{background:#12070B}
-#fx-thint .spot{left:50%;top:-20px;width:150px;height:150px;margin-left:-75px;background:radial-gradient(ellipse at 50% 30%,rgba(255,230,160,.45),transparent 65%)}
-#fx-thint .floor{left:0;right:0;bottom:0;height:16px;background:#5A3A1E}
-#fx-thint .mk{left:50%;bottom:20px;margin-left:-26px;width:52px;height:52px;font-size:44px;line-height:52px;text-align:center}
-#fx-thint .m1{animation:thFront 6s infinite}#fx-thint .m2{opacity:0;animation:thBack 6s infinite}
-#fx-thint .sg{left:50%;top:8px;margin-left:-60px;width:120px;text-align:center;font:800 11px/1 var(--display);letter-spacing:.08em;color:#F2C14E}
-#fx-thint .s1{animation:thFront 6s infinite}#fx-thint .s2{opacity:0;animation:thBack 6s infinite}
-#fx-thint .cu{top:0;bottom:16px;width:52%;background:repeating-linear-gradient(90deg,#8B1E2D 0 10px,#6E1622 10px 20px);z-index:4}
-#fx-thint .cl{left:0;transform-origin:0 0;animation:thCurL 6s ease-in-out infinite}
-#fx-thint .cr{right:0;transform-origin:100% 0;animation:thCurR 6s ease-in-out infinite}
-@keyframes thCurL{0%,8%,92%,100%{transform:translateX(0)}20%,80%{transform:translateX(-78%)}}
-@keyframes thCurR{0%,8%,92%,100%{transform:translateX(0)}20%,80%{transform:translateX(78%)}}
-@keyframes thFront{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
-@keyframes thBack{0%,45%{opacity:0}50%,95%{opacity:1}100%{opacity:0}}
-
-#fx-thpomo{background:#0B0420}
-#fx-thpomo .tv{width:58px;height:44px;border:3px solid #FF4FD8;border-radius:8px;background:#170A33;font-size:22px;line-height:38px;text-align:center;box-shadow:0 0 12px rgba(255,79,216,.6)}
-#fx-thpomo .t1{left:14px;top:28px;animation:thFloat 3s ease-in-out infinite}
-#fx-thpomo .t2{left:92px;top:58px;border-color:#39FF9E;box-shadow:0 0 12px rgba(57,255,158,.6);animation:thFloat 3.4s ease-in-out .5s infinite}
-#fx-thpomo .tv span{display:inline-block;animation:thFlick 2.4s steps(1) infinite}
-#fx-thpomo .gl{right:12px;top:30px;font:900 22px/1 var(--display);color:#4FC3FF;text-shadow:2px 0 #FF4FD8,-2px 0 #39FF9E;animation:thGlitch 1.8s steps(1) infinite}
-#fx-thpomo .sw{top:-24px;font-size:18px;animation:thFall 3s linear infinite}
-@keyframes thFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
-@keyframes thFlick{0%{opacity:1}48%{opacity:.3}50%{opacity:1}}
-@keyframes thGlitch{0%,100%{transform:none}10%{transform:translate(-3px,1px) skewX(-8deg)}12%{transform:translate(3px,-1px)}14%{transform:none}60%{transform:translate(2px,0) skewX(10deg)}62%{transform:none}}
-@keyframes thFall{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(160px) rotate(360deg);opacity:1}}
-
-#fx-thnr{background:linear-gradient(180deg,#FFF8E1,#E8EEF9)}
-#fx-thnr .bx{left:22px;bottom:4px;width:84px;height:108px;border-radius:6px;background:linear-gradient(160deg,#F2C14E,#E0922A);border:3px solid #0B2350;text-align:center;transform-origin:50% 100%;animation:thHop 1.4s ease-in-out infinite;overflow:hidden}
-#fx-thnr .bx b{display:block;margin-top:6px;font:900 11px/1.05 var(--display);color:#0B2350}
-#fx-thnr .bx span{display:block;font-size:30px;margin-top:6px}
-#fx-thnr .bx small{display:block;font:700 8px/1.1 var(--body);color:#0B2350;margin-top:4px}
-#fx-thnr .bw{left:150px;bottom:6px;font-size:40px}
-#fx-thnr .fk{left:166px;bottom:52px;font-size:14px;animation:thFlake 1.4s ease-out infinite}
-#fx-thnr .fk+.fk{left:180px;animation-delay:.45s}#fx-thnr .fk+.fk+.fk{left:158px;animation-delay:.9s}
-#fx-thnr .hs{right:16px;bottom:10px;font-size:34px;animation:thFloat 3s ease-in-out infinite}
-@keyframes thHop{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
-@keyframes thFlake{0%{transform:translate(-30px,-10px);opacity:0}30%{opacity:1}100%{transform:translate(0,30px);opacity:0}}
-
-@media (prefers-reduced-motion:reduce){
-  .skinfx .bob .bh,.skinfx .bob .sp,#fx-thmarx *,#fx-thfunc *,#fx-thfem *,#fx-thint *,#fx-thpomo *,#fx-thnr *{animation:none!important}
-  #fx-thint .cu{display:none}
-  :root[data-skin="thpomo"] body,:root[data-skin="thpomo"] .top h1,:root[data-skin="thpomo"] .xpbar i,:root[data-skin="thfunc"] .xpbar i{animation:none}
-}
+/* GCSE-style bobbleheads and backgrounds */
+.fx-layer{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.fx-persp .wm-item{position:absolute;bottom:-60px;left:var(--x);font-size:var(--s);opacity:.55;animation:wmRise var(--t) linear forwards}
+.fx-mead .wm-item{font:800 var(--s)/1 var(--display,system-ui);color:#2E2412;background:#FFF2B8;border:2px solid #D9480F;border-radius:6px 14px 14px 6px;padding:5px 10px 5px 16px;opacity:.7;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.fx-mead .wm-item::before{content:"";position:absolute;left:5px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:#fff;border:1.5px solid #D9480F}
+.pp-rays{position:absolute;left:50%;top:50%;width:260vmax;height:260vmax;margin:-130vmax 0 0 -130vmax;background:repeating-conic-gradient(from 0deg,rgba(255,210,63,.11) 0 7deg,rgba(255,60,40,.06) 7deg 14deg,transparent 14deg 22deg);animation:ppSpin 90s linear infinite}
+.pp-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 110%,rgba(255,70,40,.35),transparent 60%)}
+.pp-stripes{position:absolute;inset:-100px;background:repeating-linear-gradient(135deg,rgba(91,42,134,.09) 0 46px,rgba(255,255,255,.0) 46px 92px,rgba(30,122,74,.09) 92px 138px);animation:ppSlide 12s linear infinite}
+.pp-gear{position:absolute;opacity:.16;animation:ppSpin var(--d,30s) linear infinite}.pp-gear.r{animation-direction:reverse}
+.pp-spot{position:absolute;width:70vmax;height:70vmax;border-radius:50%;filter:blur(10px);mix-blend-mode:screen;opacity:.35}
+.pp-spot.a{background:radial-gradient(circle,#FF4FD8,transparent 60%);animation:ppSweepA 9s ease-in-out infinite alternate}
+.pp-spot.b{background:radial-gradient(circle,#3DF5E0,transparent 60%);animation:ppSweepB 11s ease-in-out infinite alternate}
+.pp-spot.c{background:radial-gradient(circle,#FFD23F,transparent 60%);animation:ppSweepA 13s ease-in-out infinite alternate-reverse}
+.pp-ball{position:absolute;left:50%;top:-14px;margin-left:-28px;font-size:56px;animation:ppSpin 6s linear infinite;opacity:.5}
+.pp-blobs{position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(255,92,168,.35),transparent 30%),radial-gradient(circle at 80% 20%,rgba(0,229,255,.3),transparent 28%),radial-gradient(circle at 60% 80%,rgba(255,225,77,.25),transparent 30%),radial-gradient(circle at 15% 85%,rgba(157,92,255,.3),transparent 28%);animation:ppHue 14s linear infinite}
+@keyframes ppSpin{to{transform:rotate(360deg)}}
+@keyframes ppSlide{to{transform:translateX(138px)}}
+@keyframes ppHue{to{filter:hue-rotate(360deg)}}
+@keyframes ppSweepA{from{transform:translate(-30vmax,-20vmax)}to{transform:translate(60vw,40vh)}}
+@keyframes ppSweepB{from{transform:translate(70vw,-25vmax)}to{transform:translate(-20vmax,50vh)}}
+@keyframes wmRise{0%{transform:translateY(0) rotate(0deg)}100%{transform:translateY(calc(-100vh - 120px)) rotate(var(--r))}}
+.bobble{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));width:100px;height:140px;z-index:41;pointer-events:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35));transition:opacity .4s}
+.bobble svg{position:absolute;display:block;overflow:visible}
+.bobble .bb-body{left:6px;bottom:0;width:88px;height:50px}
+.bobble .bb-spring{left:45px;bottom:40px;width:10px;height:20px}
+.bobble .bb-head{left:0;top:0;width:100px;height:100px;transform-origin:50% 92%;animation:bbIdle 1.9s ease-in-out infinite;pointer-events:auto;cursor:pointer}
+.bobble.boing .bb-head{animation:bbBoing 1.3s cubic-bezier(.3,.6,.4,1)}
+.bobble .bb-say{position:absolute;left:84px;top:-6px;width:max-content;max-width:210px;background:#fff;color:#1A1A1A;font:700 13px/1.3 var(--body,system-ui);padding:8px 11px;border-radius:14px 14px 14px 4px;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;transform:scale(.6);transform-origin:0 100%;transition:opacity .2s,transform .2s}
+.bobble .bb-say.on{opacity:1;transform:none}
+@keyframes bbIdle{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(6deg) translateY(-3px)}}
+@keyframes bbBoing{0%{transform:rotate(0) translateY(0) scale(1)}8%{transform:rotate(-24deg) translateY(-10px) scale(1.1)}22%{transform:rotate(19deg) translateY(-4px)}36%{transform:rotate(-13deg)}50%{transform:rotate(9deg)}64%{transform:rotate(-5deg)}80%{transform:rotate(3deg)}100%{transform:rotate(0)}}
+@media (min-width:1241px){.bobble{transform:scale(1.5);transform-origin:0 100%}}
+@media (max-width:1240px){.bobble .bb-head{pointer-events:none}}
+@media (max-width:700px){.bobble{transform:scale(.6);transform-origin:0 100%;opacity:.9}}
+@media (prefers-reduced-motion:reduce){.bobble .bb-head,.pp-rays,.pp-stripes,.pp-gear,.pp-spot,.pp-ball,.pp-blobs{animation:none!important}}
+@media (prefers-reduced-motion:reduce){:root[data-skin="thpomo"] body,:root[data-skin="thpomo"] .top h1,:root[data-skin="thpomo"] .xpbar i,:root[data-skin="thfunc"] .xpbar i{animation:none}}
 
 /* ---- little animated scenes for the pet themes (one per theme, under the title) ---- */
 .skinfx{display:none;position:relative;width:min(340px,100%);height:124px;margin:12px 0 0;pointer-events:none;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:color-mix(in srgb,var(--card) 88%,transparent)}
@@ -1523,12 +1474,12 @@ const SKINS=[
   {id:"auto", name:"Auto", lvl:1, sw:["#EEF1F7","#121829"], desc:"Follows your device"},
   {id:"light", name:"Light", lvl:1, sw:["#EEF1F7","#FFFFFF"], desc:"Always light"},
   {id:"dark", name:"Dark", lvl:1, sw:["#121829","#1B233B"], desc:"Always dark"},
-  {id:"thfunc", name:"Functionalism", lvl:4, sw:["#E3F4F1","#0E8A6E"], desc:"Theory theme: Durkheim bobbles while the cogs of society turn ⚙️"},
-  {id:"thmarx", name:"Marxism", lvl:8, sw:["#2A0707","#D7261E"], desc:"Theory theme: Marx bobbles, the red flag waves ✊"},
-  {id:"thfem", name:"Feminism", lvl:12, sw:["#F4ECFA","#6B2D8C"], desc:"Theory theme: suffragette purple, white and green ♀"},
-  {id:"thint", name:"Interactionism", lvl:20, sw:["#1A0D12","#8B1E2D"], desc:"Theory theme: front stage, back stage 🎭"},
-  {id:"thpomo", name:"Postmodernism", lvl:48, sw:["#0B0420","#FF4FD8"], desc:"Theory theme: neon, glitchy, pick 'n' mix 🍬"},
-  {id:"thnr", name:"New Right", lvl:56, sw:["#E8EEF9","#1C6FD6"], desc:"Theory theme: the cereal packet family 🥣"},
+  {id:"thfunc", name:"Functionalism", lvl:4, sw:["#E3F4F1","#0E8A6E"], desc:"Theory theme: Durkheim bobbles in the corner while the cogs of society turn ⚙️ Tap him for a quote"},
+  {id:"thmarx", name:"Marxism", lvl:8, sw:["#2A0707","#D7261E"], desc:"Theory theme: Marx bobbles in the corner, workers of the world unite ✊ Tap him for a quote"},
+  {id:"thfem", name:"Feminism", lvl:12, sw:["#F4ECFA","#6B2D8C"], desc:"Theory theme: Harriet Martineau bobbles in suffragette colours (ear trumpet included) 💜 Tap her for a quote"},
+  {id:"thint", name:"Interactionism", lvl:20, sw:["#1A0D12","#8B1E2D"], desc:"Theory theme: George Herbert Mead bobbles while the labels fly 🏷️ Tap him for a quote"},
+  {id:"thpomo", name:"Postmodernism", lvl:48, sw:["#0B0420","#FF4FD8"], desc:"Theory theme: a pick 'n' mix postmodern head in neon 🌀 Tap it for a quote"},
+  {id:"thnr", name:"New Right", lvl:56, sw:["#E8EEF9","#1C6FD6"], desc:"Theory theme: the cereal packet family mascot 🥣 Tap it for a quote"},
   {id:"dreams", name:"Warm Bath", lvl:6, sw:["#1A1640","#B9A7FF"], desc:"Parsons: the family soothes away the stress of the day 🛁"},
   {id:"coffee", name:"Coffee House", lvl:10, sw:["#2A1A12","#D9A066"], desc:"Habermas: public debate began in the coffee houses ☕"},
   {id:"volts", name:"Revolution", lvl:14, sw:["#111111","#FFD400"], desc:"Workers of the world, revise! ⚡"},
@@ -1628,24 +1579,35 @@ const SKIN_FX={
   scholar:()=>`<div class="fa wsc"><span class="wl" style="top:22px"></span><span class="wl" style="top:44px"></span><span class="wl" style="top:66px"></span></div><span class="fa tk tk1">✓</span><span class="fa tk tk2">✓</span><span class="fa tk tk3">✓</span><span class="fa pen">🖊️</span><div class="fa seal">A*</div><span class="fl">Top band ✦</span>`,
   squeaks:()=>`<div class="mz">${MAZE}<span class="ch">🌰</span><div class="rt">${petSVG(5,"happy",40)}</div></div><span class="fl">Professor Acorn runs the maze 🎓</span>`
 };
-/* bobblehead: a head on a spring above a little body. head = SVG inner for a 0 0 80 92 face area, coat = body colour */
-const bobble=(head,coat,label)=>`<div class="fa bob"><svg viewBox="0 0 80 118"><rect x="${label&&label.length>8?4:18}" y="100" width="${label&&label.length>8?72:44}" height="18" rx="8" fill="${coat}"/><rect x="30" y="112" width="20" height="6" rx="2" fill="rgba(0,0,0,.25)"/>${label?`<text x="40" y="113" text-anchor="middle" font-size="${label.length>8?6:7}" font-weight="800" fill="#fff" font-family="var(--display)">${label}</text>`:""}<g class="sp"><polyline points="40,86 34,90 46,93 34,96 46,99 40,102" fill="none" stroke="#9AA0AE" stroke-width="2.4" stroke-linejoin="round"/></g><g class="bh">${head}</g></svg></div>`;
-const HEAD_MARX=`<g fill="#F4F1EA" stroke="#C9C2B4" stroke-width="1.4"><circle cx="20" cy="28" r="15"/><circle cx="40" cy="18" r="17"/><circle cx="60" cy="28" r="15"/><circle cx="12" cy="46" r="12"/><circle cx="68" cy="46" r="12"/></g><ellipse cx="40" cy="44" rx="18" ry="19" fill="#F2C9A8"/><path d="M26 36 q6 -4 11 0 M43 36 q6 -4 11 0" stroke="#EDE8DD" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="33" cy="42" r="2.4" fill="#2A2230"/><circle cx="47" cy="42" r="2.4" fill="#2A2230"/><path d="M40 44 q-3 6 0 8" stroke="#C99A7A" stroke-width="1.6" fill="none"/><path d="M18 46 Q14 80 40 90 Q66 80 62 46 Q54 60 40 60 Q26 60 18 46Z" fill="#F4F1EA" stroke="#C9C2B4" stroke-width="1.4"/><path d="M29 55 Q40 49 51 55 Q40 59 29 55Z" fill="#E2DCCF"/><path d="M34 62 q6 4 12 0" stroke="#B8AFA0" stroke-width="1.6" fill="none"/>`;
-const HEAD_DURK=`<path d="M22 38 q-4 -8 2 -14" stroke="#4A3324" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M58 38 q4 -8 -2 -14" stroke="#4A3324" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="40" cy="38" rx="18" ry="22" fill="#F0C7A4"/><path d="M28 14 q12 -8 24 0" stroke="#E2B48E" stroke-width="2" fill="none"/><path d="M27 34 q5 -3 10 0 M43 34 q5 -3 10 0" stroke="#3A271B" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="33" cy="40" r="5.5" fill="none" stroke="#2A2230" stroke-width="1.6"/><circle cx="47" cy="40" r="5.5" fill="none" stroke="#2A2230" stroke-width="1.6"/><path d="M38.5 40 h3" stroke="#2A2230" stroke-width="1.6"/><circle cx="33" cy="40" r="2" fill="#2A2230"/><circle cx="47" cy="40" r="2" fill="#2A2230"/><path d="M24 48 Q24 72 40 92 Q56 72 56 48 Q49 58 40 58 Q31 58 24 48Z" fill="#3A271B"/><path d="M30 53 Q40 47 50 53 Q40 57 30 53Z" fill="#2A1B12"/>`;
-const HEAD_WOLL=`<g fill="#7A4A2A"><circle cx="22" cy="30" r="11"/><circle cx="58" cy="30" r="11"/><circle cx="18" cy="48" r="9"/><circle cx="62" cy="48" r="9"/><circle cx="40" cy="20" r="18"/></g><path d="M16 22 Q40 0 64 22 Q40 14 16 22Z" fill="#FFFFFF" stroke="#D5BFE6" stroke-width="1.4"/><ellipse cx="40" cy="44" rx="17" ry="20" fill="#F6D2B8"/><path d="M27 36 q5 -3 10 0 M43 36 q5 -3 10 0" stroke="#5A3420" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="33" cy="42" r="2.4" fill="#2A2230"/><circle cx="47" cy="42" r="2.4" fill="#2A2230"/><ellipse cx="29" cy="50" rx="3.4" ry="2" fill="#F2A08C" opacity=".8"/><ellipse cx="51" cy="50" rx="3.4" ry="2" fill="#F2A08C" opacity=".8"/><path d="M34 54 q6 5 12 0" stroke="#A23A4A" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M28 66 q12 8 24 0 l2 20 h-28z" fill="#FFFFFF" stroke="#D5BFE6" stroke-width="1.2"/>`;
-const GEAR=c=>`<svg viewBox="0 0 54 54"><g fill="${c}"><circle cx="27" cy="27" r="18"/>${[0,45,90,135,180,225,270,315].map(a=>`<rect x="23" y="1" width="8" height="10" rx="2" transform="rotate(${a} 27 27)"/>`).join("")}</g><circle cx="27" cy="27" r="7" fill="rgba(0,0,0,.25)"/></svg>`;
-Object.assign(SKIN_FX,{
-  thmarx:()=>`<span class="fl" style="left:auto;right:10px">Workers of the world, revise! ✊</span>${bobble(HEAD_MARX,"#D7261E","MARX")}<div class="fa flag"><i></i><b>★</b></div><div class="fa g1">${GEAR("#C9A24A")}</div><div class="fa g2">${GEAR("#8A6A2A")}</div><span class="fa st" style="right:150px;top:30px">★</span><span class="fa st" style="right:30px;top:24px;animation-delay:.8s">★</span><span class="fa st" style="right:120px;top:70px;animation-delay:.4s">★</span>`,
-  thfunc:()=>`<span class="fl" style="left:auto;right:10px;top:auto;bottom:8px">Everything has a function ⚙️</span>${bobble(HEAD_DURK,"#0E8A6E","DURKHEIM")}<div class="fa cg c1">${GEAR("#0E8A6E")}</div><div class="fa ce" style="left:104px;bottom:30px">👪</div><div class="fa cg c2">${GEAR("#3CC9A5")}</div><div class="fa ce" style="left:152px;bottom:52px">🏫</div><div class="fa cg c3">${GEAR("#0E8A6E")}</div><div class="fa ce" style="left:200px;bottom:26px">⛪</div><svg class="fa ecg" viewBox="0 0 96 30"><path d="M0 15 H30 L36 4 L42 26 L48 15 H96" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linejoin="round"/></svg>`,
-  thfem:()=>`<span class="fl" style="left:auto;right:10px">1792: A Vindication of the Rights of Woman</span>${bobble(HEAD_WOLL,"#6B2D8C","WOLLSTONECRAFT")}<div class="fa pl p1"><b>VOTES FOR WOMEN</b><i></i></div><div class="fa pl p2"><b>EQUAL PAY</b><i></i></div><div class="fa pl p3"><b>SMASH THE PATRIARCHY</b><i></i></div><span class="fa vs" style="left:150px;top:30px">♀</span><span class="fa vs" style="left:222px;top:24px;animation-delay:1s">♀</span><span class="fa vs" style="left:300px;top:34px;animation-delay:2s">♀</span>`,
-  thint:()=>`<div class="fa spot"></div><div class="fa floor"></div><span class="fa sg s1">FRONT STAGE</span><span class="fa sg s2">BACK STAGE</span><span class="fa mk m1">😁</span><span class="fa mk m2">😮‍💨</span><div class="fa cu cl"></div><div class="fa cu cr"></div><span class="fl" style="top:auto;bottom:22px;left:auto;right:10px;z-index:6;color:#F2C14E">Goffman's dramaturgy</span>`,
-  thpomo:()=>`<span class="fl" style="color:#39FF9E">Pick 'n' mix identity · hyperreality</span><div class="fa tv t1"><span>📺</span></div><div class="fa tv t2"><span>🤳</span></div><span class="fa gl">HYPERREAL</span>${["🍬","🍭","🍫","🍬","🍩","🍭"].map((s,i)=>`<span class="fa sw" style="left:${150+i*30}px;animation-delay:${(i*0.5).toFixed(1)}s">${s}</span>`).join("")}`,
-  thnr:()=>`<span class="fl" style="left:auto;right:10px">The cereal packet family</span><div class="fa bx"><b>FAMILY<br>FLAKES</b><span>👨‍👩‍👧‍👦</span><small>Traditional<br>values inside!</small></div><span class="fa bw">🥣</span><span class="fa fk">🌾</span><span class="fa fk">🌾</span><span class="fa fk">🌾</span><span class="fa hs">🏡</span>`
-});
+/* ===== theory themes: GCSE-style bobbleheads (bottom-left), themed backgrounds and rising items ===== */
+const PERSP_FX={"durkheim": {"head": "<g fill=\"#5A4636\"><ellipse cx=\"29\" cy=\"46\" rx=\"6\" ry=\"11\"/><ellipse cx=\"71\" cy=\"46\" rx=\"6\" ry=\"11\"/></g><circle cx=\"28\" cy=\"52\" r=\"5\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><circle cx=\"72\" cy=\"52\" r=\"5\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><ellipse cx=\"50\" cy=\"45\" rx=\"21\" ry=\"27\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><ellipse cx=\"42\" cy=\"28\" rx=\"7\" ry=\"4\" fill=\"#fff\" opacity=\".45\"/><path d=\"M30 52 Q32 80 50 95 Q68 80 70 52 Q61 66 50 66 Q39 66 30 52Z\" fill=\"#4A3A2E\"/><path d=\"M37 60 Q44 55 50 59 Q56 55 63 60 Q56 64 50 62 Q44 64 37 60Z\" fill=\"#33261C\"/><path d=\"M36 40 L46 42 M54 42 L64 40\" stroke=\"#33261C\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"47\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"58\" cy=\"47\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"43\" cy=\"46\" r=\".9\" fill=\"#fff\"/><circle cx=\"59\" cy=\"46\" r=\".9\" fill=\"#fff\"/><path d=\"M50 46 Q47 53 50 55 Q53 55 54 53\" fill=\"none\" stroke=\"#8A5A3C\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>", "body": "<path d=\"M3 50 Q5 14 44 9 Q83 14 85 50Z\" fill=\"#22303A\"/><path d=\"M33 11 L44 32 L55 11Z\" fill=\"#fff\"/><path d=\"M33 11 L40 30 L30 26Z M55 11 L48 30 L58 26Z\" fill=\"rgba(0,0,0,.25)\"/><path d=\"M40 13 L48 13 L44 24Z\" fill=\"#1A1A1A\"/>", "say": ["Crime is normal. Functional, even!", "Shared values hold society together.", "Anomie: when the norms break down.", "Punishment reaffirms the boundaries.", "School is society in miniature."], "rise": ["⚙️", "🧩", "⚙️", "🔩", "🫀"], "ms": 2400, "bg": null}, "marx": {"head": "<g fill=\"#EFEFEA\" stroke=\"#9A9A92\" stroke-width=\"1.5\"><circle cx=\"23\" cy=\"42\" r=\"14\"/><circle cx=\"77\" cy=\"42\" r=\"14\"/><circle cx=\"30\" cy=\"24\" r=\"13\"/><circle cx=\"50\" cy=\"17\" r=\"14\"/><circle cx=\"70\" cy=\"24\" r=\"13\"/><circle cx=\"17\" cy=\"58\" r=\"11\"/><circle cx=\"83\" cy=\"58\" r=\"11\"/></g><ellipse cx=\"50\" cy=\"48\" rx=\"21\" ry=\"24\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><g fill=\"#F6F6F1\" stroke=\"#9A9A92\" stroke-width=\"1.5\"><circle cx=\"28\" cy=\"60\" r=\"10\"/><circle cx=\"72\" cy=\"60\" r=\"10\"/><circle cx=\"34\" cy=\"70\" r=\"12\"/><circle cx=\"66\" cy=\"70\" r=\"12\"/><circle cx=\"50\" cy=\"76\" r=\"15\"/><circle cx=\"40\" cy=\"86\" r=\"11\"/><circle cx=\"60\" cy=\"86\" r=\"11\"/><circle cx=\"50\" cy=\"92\" r=\"9\"/></g><path d=\"M37 61 Q50 54 63 61 Q50 66 37 61Z\" fill=\"#E4E4DD\" stroke=\"#9A9A92\" stroke-width=\"1.2\"/><path d=\"M35 38 L46 41 M54 41 L65 38\" stroke=\"#6B6B66\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"46\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"58\" cy=\"46\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"43\" cy=\"45\" r=\".9\" fill=\"#fff\"/><circle cx=\"59\" cy=\"45\" r=\".9\" fill=\"#fff\"/><path d=\"M50 45 Q47 52 50 54 Q53 54 54 52\" fill=\"none\" stroke=\"#8A5A3C\" stroke-width=\"1.6\" stroke-linecap=\"round\"/>", "body": "<path d=\"M3 50 Q5 14 44 9 Q83 14 85 50Z\" fill=\"#1F1B1B\"/><path d=\"M33 11 L44 32 L55 11Z\" fill=\"#fff\"/><path d=\"M33 11 L40 30 L30 26Z M55 11 L48 30 L58 26Z\" fill=\"rgba(0,0,0,.25)\"/><path d=\"M38 14 L50 14 L44 20Z\" fill=\"#B22222\"/>", "say": ["Workers of the world, unite!", "The bourgeoisie own the means of production.", "That's false class consciousness, comrade.", "Religion is the opium of the people.", "History is the story of class struggle!"], "rise": ["✊", "✊", "📕", "🏭", "⭐", "💰"], "ms": 2000, "bg": "<div class=\"pp-rays\"></div><div class=\"pp-glow\"></div>"}, "martineau": {"head": "<path d=\"M22 50 Q19 14 50 12 Q81 14 78 50 Q72 36 50 34 Q28 36 22 50Z\" fill=\"#FFFFFF\" stroke=\"#B9AFC8\" stroke-width=\"1.5\"/><g fill=\"#fff\" stroke=\"#B9AFC8\" stroke-width=\"1.2\"><circle cx=\"24\" cy=\"50\" r=\"3\"/><circle cx=\"76\" cy=\"50\" r=\"3\"/><circle cx=\"27\" cy=\"40\" r=\"3\"/><circle cx=\"73\" cy=\"40\" r=\"3\"/><circle cx=\"33\" cy=\"32\" r=\"3\"/><circle cx=\"67\" cy=\"32\" r=\"3\"/></g><ellipse cx=\"50\" cy=\"54\" rx=\"20\" ry=\"23\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><path d=\"M30 52 Q29 33 50 33 Q71 33 70 52 Q66 41 50 40 Q34 41 30 52Z\" fill=\"#4A3426\"/><path d=\"M50 33 L50 40\" stroke=\"#2E1F16\" stroke-width=\"1.4\"/><path d=\"M36 72 Q42 82 50 84 M64 72 Q58 82 50 84\" stroke=\"#5B2A86\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"85\" r=\"3.5\" fill=\"#5B2A86\"/><circle cx=\"42\" cy=\"53\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"58\" cy=\"53\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"43\" cy=\"52\" r=\".9\" fill=\"#fff\"/><circle cx=\"59\" cy=\"52\" r=\".9\" fill=\"#fff\"/><path d=\"M50 53 Q47 60 50 62 Q53 62 54 60\" fill=\"none\" stroke=\"#8A5A3C\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"35\" cy=\"62\" r=\"4\" fill=\"#F28B82\" opacity=\".35\"/><circle cx=\"65\" cy=\"62\" r=\"4\" fill=\"#F28B82\" opacity=\".35\"/><path d=\"M43 66 Q50 71 57 66\" fill=\"none\" stroke=\"#8A3B3B\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M68 55 L86 46 Q96 43 96 54 Q96 65 86 62 L68 59Z\" fill=\"#D4AF55\" stroke=\"#8A6A22\" stroke-width=\"1.5\"/><ellipse cx=\"95\" cy=\"54\" rx=\"3\" ry=\"8\" fill=\"#8A6A22\"/>", "body": "<path d=\"M3 50 Q5 14 44 9 Q83 14 85 50Z\" fill=\"#5B2A86\"/><path d=\"M28 12 Q44 26 60 12 Q58 20 44 24 Q30 20 28 12Z\" fill=\"#fff\" stroke=\"#D8CBE8\"/><path d=\"M44 24 L44 50\" stroke=\"#1E7A4A\" stroke-width=\"4\"/>", "say": ["Pardon? Speak into the trumpet!", "Women deserve the same rights as men.", "Observe society carefully and fairly.", "Education for girls too!", "Don't judge other cultures by your own morals."], "rise": ["💜", "💚", "🤍", "📣", "✒️", "📚"], "ms": 1900, "bg": "<div class=\"pp-stripes\"></div>"}, "mead": {"head": "<circle cx=\"29\" cy=\"52\" r=\"5\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><circle cx=\"71\" cy=\"52\" r=\"5\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><g fill=\"#CFCFC8\"><ellipse cx=\"30\" cy=\"42\" rx=\"6\" ry=\"9\"/><ellipse cx=\"70\" cy=\"42\" rx=\"6\" ry=\"9\"/></g><ellipse cx=\"50\" cy=\"47\" rx=\"21\" ry=\"26\" fill=\"#F1C8A4\" stroke=\"#8A5A3C\" stroke-width=\"1.5\"/><ellipse cx=\"43\" cy=\"29\" rx=\"7\" ry=\"4\" fill=\"#fff\" opacity=\".45\"/><path d=\"M33 60 Q35 78 50 82 Q65 78 67 60 Q60 68 50 68 Q40 68 33 60Z\" fill=\"#E9E9E2\" stroke=\"#A9A9A0\" stroke-width=\"1.2\"/><path d=\"M37 61 Q50 55 63 61 Q50 65 37 61Z\" fill=\"#DADAD2\" stroke=\"#A9A9A0\" stroke-width=\"1\"/><circle cx=\"42\" cy=\"48\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"58\" cy=\"48\" r=\"2.8\" fill=\"#2A1A10\"/><circle cx=\"43\" cy=\"47\" r=\".9\" fill=\"#fff\"/><circle cx=\"59\" cy=\"47\" r=\".9\" fill=\"#fff\"/><path d=\"M50 47 Q47 54 50 56 Q53 56 54 54\" fill=\"none\" stroke=\"#8A5A3C\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#3A3A3A\" stroke-width=\"1.8\"><circle cx=\"42\" cy=\"48\" r=\"7\"/><circle cx=\"58\" cy=\"48\" r=\"7\"/><path d=\"M49 48 L51 48 M35 47 L29 45 M65 47 L71 45\"/></g>", "body": "<path d=\"M3 50 Q5 14 44 9 Q83 14 85 50Z\" fill=\"#4A4038\"/><path d=\"M33 11 L44 32 L55 11Z\" fill=\"#fff\"/><path d=\"M33 11 L40 30 L30 26Z M55 11 L48 30 L58 26Z\" fill=\"rgba(0,0,0,.25)\"/><path d=\"M41 13 L47 13 L45 30 L44 32 L43 30Z\" fill=\"#7A2E1E\"/>", "say": ["I see myself as others see me.", "Labels stick. Choose them wisely!", "Meanings come from interaction.", "The self is social.", "Would you call that pupil 'bright'?"], "rise": ["DEVIANT", "BRIGHT", "TROUBLEMAKER", "GOOD PUPIL", "LAZY", "GENIUS", "CLASS CLOWN", "HARD WORKER"], "ms": 2100, "bg": ""}, "postmodern": {"head": "<path d=\"M50 14 L76 26 L80 60 L62 90 L50 84Z\" fill=\"#00E5FF\" stroke=\"#0E0E1A\" stroke-width=\"2\"/><path d=\"M50 10 L24 30 L18 62 L38 92 L50 84Z\" fill=\"#FF5CA8\" stroke=\"#0E0E1A\" stroke-width=\"2\"/><path d=\"M28 20 Q40 4 58 12 Q48 18 40 30Z\" fill=\"#FFE14D\" stroke=\"#0E0E1A\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"44\" r=\"8\" fill=\"#fff\" stroke=\"#0E0E1A\" stroke-width=\"2\"/><circle cx=\"38\" cy=\"45\" r=\"3.5\" fill=\"#0E0E1A\"/><path d=\"M58 50 L72 44 L68 58Z\" fill=\"#fff\" stroke=\"#0E0E1A\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"51\" r=\"2.5\" fill=\"#0E0E1A\"/><path d=\"M50 50 L62 64 L50 66\" fill=\"#FFE14D\" stroke=\"#0E0E1A\" stroke-width=\"2\"/><path d=\"M34 74 Q44 68 50 76 Q58 70 66 78\" fill=\"none\" stroke=\"#0E0E1A\" stroke-width=\"3\" stroke-linecap=\"round\"/>", "body": "<path d=\"M3 50 Q5 14 44 9 Q83 14 85 50Z\" fill=\"#9D5CFF\"/><path d=\"M44 9 L60 50 L85 50 Q83 14 44 9Z\" fill=\"#FFE14D\"/><path d=\"M3 50 Q5 14 30 10 L24 50Z\" fill=\"#00E5FF\"/>", "say": ["There's no one right family.", "Pick and mix your identity!", "Big theories? Not for me.", "Is this face even a face?", "Everything is fragmented. Including me."], "rise": ["🌀", "🎭", "📱", "🛍️", "🎨", "🌈", "💿", "🧩"], "ms": 1500, "bg": "<div class=\"pp-blobs\"></div>"}, "newright": {"head": "<rect x=\"22\" y=\"10\" width=\"56\" height=\"78\" rx=\"6\" fill=\"#E03A3A\" stroke=\"#8C1C1C\" stroke-width=\"2\"/><rect x=\"27\" y=\"15\" width=\"46\" height=\"14\" rx=\"3\" fill=\"#FFD23F\"/><text x=\"50\" y=\"25.5\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"900\" font-size=\"8\" fill=\"#8C1C1C\">FAMILY</text><text x=\"50\" y=\"84\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"900\" font-size=\"8\" fill=\"#FFD23F\">FLAKES</text><circle cx=\"40\" cy=\"45\" r=\"7\" fill=\"#fff\"/><circle cx=\"60\" cy=\"45\" r=\"7\" fill=\"#fff\"/><circle cx=\"41\" cy=\"46\" r=\"3.2\" fill=\"#1A1A1A\"/><circle cx=\"61\" cy=\"46\" r=\"3.2\" fill=\"#1A1A1A\"/><path d=\"M36 60 Q50 74 64 60\" fill=\"#fff\" stroke=\"#8C1C1C\" stroke-width=\"2\"/><circle cx=\"31\" cy=\"57\" r=\"4\" fill=\"#FF9AA2\" opacity=\".6\"/><circle cx=\"69\" cy=\"57\" r=\"4\" fill=\"#FF9AA2\" opacity=\".6\"/>", "body": "<path d=\"M2 18 L86 18 Q82 50 44 50 Q6 50 2 18Z\" fill=\"#3A6FD8\" stroke=\"#1E3E8C\" stroke-width=\"2\"/><ellipse cx=\"44\" cy=\"18\" rx=\"42\" ry=\"7\" fill=\"#F5E6C8\" stroke=\"#1E3E8C\" stroke-width=\"2\"/><g fill=\"#E8B04A\"><circle cx=\"24\" cy=\"16\" r=\"3\"/><circle cx=\"36\" cy=\"14\" r=\"3\"/><circle cx=\"52\" cy=\"15\" r=\"3\"/><circle cx=\"64\" cy=\"17\" r=\"3\"/></g>", "say": ["Two parents, 2.4 kids, one breakfast table!", "Marriage first, says the New Right.", "Too much welfare creates dependency, they say.", "Critics say I'm a myth. Rude.", "Part of a balanced family breakfast."], "rise": ["🥣", "🥛", "🏠", "💍", "🍞", "🧸"], "ms": 2300, "bg": ""}};
+const THEORY_BOB={thfunc:"durkheim",thmarx:"marx",thfem:"martineau",thint:"mead",thpomo:"postmodern",thnr:"newright"};
+const TFX={el:null,bob:null,timers:[]};
+const tfxRnd=(a,b)=>a+Math.random()*(b-a), tfxPick=a=>a[Math.floor(Math.random()*a.length)];
+function theoryFxStop(){ TFX.timers.forEach(t=>{ clearInterval(t); clearTimeout(t); }); TFX.timers=[]; if(TFX.el) TFX.el.remove(); if(TFX.bob) TFX.bob.remove(); TFX.el=TFX.bob=null; }
+function tfxGears(el){ const cog=(x,y,r,d,rev,col)=>`<svg class="pp-gear${rev?" r":""}" style="left:${x};top:${y};width:${r*2}px;height:${r*2}px;--d:${d}s" viewBox="-50 -50 100 100"><circle r="38" fill="none" stroke="${col}" stroke-width="16" stroke-dasharray="11 8.9"/><circle r="31" fill="none" stroke="${col}" stroke-width="10"/><circle r="9" fill="none" stroke="${col}" stroke-width="7"/><path d="M0 -26 V26 M-26 0 H26" stroke="${col}" stroke-width="6"/></svg>`;
+  el.innerHTML=cog("-60px","8vh",140,40,0,"#10302E")+cog("calc(100vw - 190px)","55vh",160,46,1,"#C08A2E")+cog("calc(100vw - 120px)","4vh",90,26,0,"#10302E")+cog("-40px","70vh",110,30,1,"#C08A2E"); }
+function tfxRise(el, text, size, t){ const d=document.createElement("span"); d.className="wm-item"; d.textContent=text;
+  d.style.setProperty("--x",tfxRnd(2,94).toFixed(1)+"vw"); d.style.setProperty("--s",size+"px"); d.style.setProperty("--t",t+"s"); d.style.setProperty("--r",tfxRnd(-40,40).toFixed(0)+"deg");
+  el.appendChild(d); setTimeout(()=>d.remove(), t*1000+300); }
+function theoryFx(id){
+  theoryFxStop(); const k=THEORY_BOB[id]; if(!k) return; const P=PERSP_FX[k];
+  let still=false; try{ still=matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(e){}
+  const el=document.createElement("div"); el.className="fx-layer fx-persp fx-"+k; el.setAttribute("aria-hidden","true");
+  if(P.bg===null) tfxGears(el); else el.innerHTML=P.bg; document.body.appendChild(el); TFX.el=el;
+  const w=document.createElement("div"); w.innerHTML=`<div class="bobble bb-${k}" aria-hidden="true"><svg class="bb-body" viewBox="0 0 88 50">${P.body}</svg><svg class="bb-spring" viewBox="0 0 10 20"><path d="M5 0 L1 3 L9 6 L1 9 L9 12 L1 15 L9 18 L5 20" stroke="#9A9A9A" fill="none" stroke-width="1.8"/></svg><svg class="bb-head" viewBox="0 0 100 100">${P.head}</svg><div class="bb-say"></div></div>`;
+  const b=TFX.bob=w.firstElementChild; document.body.appendChild(b);
+  let si=Math.floor(Math.random()*P.say.length), st;
+  b.querySelector(".bb-head").addEventListener("click",()=>{ theoryBoing(); const s=b.querySelector(".bb-say"); s.textContent=P.say[si++%P.say.length]; s.classList.add("on"); clearTimeout(st); st=setTimeout(()=>s.classList.remove("on"),2600); });
+  if(still) return;
+  const rise=()=>{ if(TFX.el===el && !document.hidden) tfxRise(el, tfxPick(P.rise), k==="mead"?Math.round(tfxRnd(12,17)):Math.round(tfxRnd(22,40)), tfxRnd(12,19).toFixed(1)); };
+  for(let i=0;i<4;i++) TFX.timers.push(setTimeout(rise,i*600)); TFX.timers.push(setInterval(rise,P.ms));
+}
+function theoryBoing(){ const b=TFX.bob; if(!b || !b.isConnected) return; b.classList.remove("boing"); void b.offsetWidth; b.classList.add("boing"); }
 
 function skinFxMake(id){ const f=SKIN_FX[id]; if(!f || document.getElementById("fx-"+id)) return; const top=document.querySelector(".top"); if(!top) return;
   const d=document.createElement("div"); d.className="skinfx"; d.id="fx-"+id; d.setAttribute("aria-hidden","true"); d.innerHTML=f(); const h=top.querySelector("h1"); h?h.after(d):top.appendChild(d); }
-function applySkin(id){ setTimeout(()=>skinFxMake(id),0); if(id==="fount") setTimeout(fountStart,0); else fountStop(); if(id==="petpigeon") setTimeout(pongMake,0); if(id==="arcade8" && !document.getElementById("pixelCss")){ const l=document.createElement("link"); l.id="pixelCss"; l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"; document.head.appendChild(l); } const r=document.documentElement; r.removeAttribute("data-skin"); r.removeAttribute("data-theme"); if(id==="light"||id==="dark") r.setAttribute("data-theme",id); else if(id && id!=="auto") r.setAttribute("data-skin",id); }
+function applySkin(id){ setTimeout(()=>{ skinFxMake(id); theoryFx(id); },0); if(id==="fount") setTimeout(fountStart,0); else fountStop(); if(id==="petpigeon") setTimeout(pongMake,0); if(id==="arcade8" && !document.getElementById("pixelCss")){ const l=document.createElement("link"); l.id="pixelCss"; l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"; document.head.appendChild(l); } const r=document.documentElement; r.removeAttribute("data-skin"); r.removeAttribute("data-theme"); if(id==="light"||id==="dark") r.setAttribute("data-theme",id); else if(id && id!=="auto") r.setAttribute("data-skin",id); }
 { const TH_SWAP={mint:"thfunc",peach:"thmarx",sky:"thfem",lavender:"thint",grape:"thpomo",cocoa:"thnr"}; if(TH_SWAP[store.theme]){ store.theme=TH_SWAP[store.theme]; save(); } }
 applySkin(store.theme);
 
@@ -2144,6 +2106,7 @@ function tone(f,d,type="sine",t0=0,vol=.07){
   }catch(e){}
 }
 function sfx(k){
+  if(k==="ok") theoryBoing();
   if(k==="ok"){ const f=523*Math.pow(1.0595,Math.min(combo,14)); tone(f,.12,"triangle"); tone(f*1.5,.16,"triangle",.06); }
   else if(k==="no") tone(140,.22,"sawtooth",0,.04);
   else if(k==="lvl") [523,659,784,1047,1319].forEach((f,i)=>tone(f,.3,"triangle",i*.09));
